@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\PersonalExecutive.Domain\PersonalExecutive.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- ILogger<T> and the logging extensions: the same abstractions the rest of the app logs
+         with (no new package family, no logging provider). -->
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.0" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

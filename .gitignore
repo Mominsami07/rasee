@@ -1,0 +1,46 @@
+# .NET
+bin/
+obj/
+*.user
+.vs/
+TestResults/
+coverage/
+
+# Node / frontend
+node_modules/
+dist/
+*.local
+
+# Secrets and local config (never commit)
+.env
+.env.*
+!.env.example
+appsettings.*.local.json
+secrets/
+client_secret*.json
+*credentials*.json
+*.pfx
+*.pem
+*.key
+
+# ASP.NET Data Protection keys (if stored locally)
+keys/
+
+# Agent working state (sessions are copied into eval/sessions by the harness)
+.subq-agent/*
+!.subq-agent/config.json
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Editor local-history extension
+.history/
+
+# Generated dashboard data
+eval/report/out/
+eval/report/out-ar/
+tools/public-export/private-patterns.txt

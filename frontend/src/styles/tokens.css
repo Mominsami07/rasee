@@ -1,0 +1,137 @@
+/*
+ * Design tokens (design-tracking.md section 4).
+ *
+ * This is the ONLY file in src/ that may contain hex colours. Components use the Tailwind
+ * utilities mapped from these variables in style.css (bg-surface, text-ink, border-line, ...).
+ * The three themes are the same component set with a different palette, applied through
+ * <html data-theme="periwinkle|warm|dark">.
+ */
+
+:root,
+:root[data-theme='periwinkle'] {
+  color-scheme: light;
+
+  --bg: #f3f2fa;
+  --nav: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #f3f2fa;
+  --line: #e6e4f2;
+  --ink: #1f1d47;
+  --muted: #6b6a8a;
+  --primary: #5551d6;
+  --on-primary: #ffffff;
+  --primary-soft: #ecebfb;
+  --inverse: #1f1d47;
+  --on-inverse: #ffffff;
+  --success: #2f8f5b;
+  --success-soft: #ddf3e8;
+  --warning: #b7791f;
+  --warning-soft: #fff1d6;
+  --danger: #d9534f;
+  --danger-soft: #fde7e1;
+  --info: #3b6fd8;
+  --info-soft: #e3ecfd;
+  --ai: #5551d6;
+  --ai-soft: #ecebfb;
+  --focus: #5551d6;
+  --surface-accent: var(--surface);
+}
+
+:root[data-theme='warm'] {
+  color-scheme: light;
+
+  --bg: #fbf8f3;
+  --nav: #f6efe7;
+  --surface: #ffffff;
+  --surface-2: #fbf6ef;
+  --line: #ede4d8;
+  --ink: #1f1a17;
+  --muted: #7a6f66;
+  --primary: #c8643b;
+  --on-primary: #ffffff;
+  --primary-soft: #f8e7de;
+  --inverse: #2b2522;
+  --on-inverse: #fbf8f3;
+  --success: #5e8c6a;
+  --success-soft: #dce8e0;
+  --warning: #b7862a;
+  --warning-soft: #f3e8cc;
+  --danger: #c2553a;
+  --danger-soft: #f7ddd3;
+  --info: #4c6fa8;
+  --info-soft: #e2e8f2;
+  --ai: #7b5cc9;
+  --ai-soft: #eee7fa;
+  --focus: #c8643b;
+  --surface-accent: var(--surface);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg: #121620;
+  --nav: #121620;
+  --surface: #181e2b;
+  --surface-2: #1f2633;
+  --line: #2a3242;
+  --ink: #e8ecf3;
+  --muted: #8a93a6;
+  --primary: #7dd3a8;
+  --on-primary: #0f1a14;
+  --primary-soft: #1e3a2f;
+  --inverse: #f2f4f8;
+  --on-inverse: #121620;
+  --success: #6fd3a5;
+  --success-soft: #173a2c;
+  --warning: #e7b45a;
+  --warning-soft: #3a2f1a;
+  --danger: #f08a70;
+  --danger-soft: #3a2422;
+  --info: #9aa5ff;
+  --info-soft: #252b52;
+  --ai: #b39dff;
+  --ai-soft: #2a2448;
+  --focus: #7dd3a8;
+  /* The Dark theme's approval panel (image 2) uses a subtle gradient surface. */
+  --surface-accent: linear-gradient(160deg, #1e2a44, #1a2236);
+}
+
+:root {
+  /* Radii (4.3) */
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 16px;
+  --r-xl: 22px;
+  --r-pill: 999px;
+
+  /* Elevation (4.3) */
+  --shadow-card: 0 1px 2px rgb(20 20 50 / 0.04);
+  --shadow-pop: 0 12px 32px rgb(20 20 50 / 0.16);
+
+  /* Motion (4.3) */
+  --motion-fast: 150ms ease-out;
+  --motion-slow: 200ms ease-out;
+
+  /* Typography (4.2) */
+  --font-sans: 'Manrope Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Manrope Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Consolas, monospace;
+
+  /*
+   * The colour suggestions of the category form (a user-chosen category colour, stored by the
+   * API as #RRGGBB). The view shows these variables and sends the hex the browser resolves.
+   */
+  --category-swatch-1: #64748b;
+  --category-swatch-2: #ef4444;
+  --category-swatch-3: #f97316;
+  --category-swatch-4: #eab308;
+  --category-swatch-5: #22c55e;
+  --category-swatch-6: #0ea5e9;
+  --category-swatch-7: #6366f1;
+  --category-swatch-8: #a855f7;
+}
+
+/* Fraunces is the display font in the Dark theme only. */
+:root[data-theme='dark'] {
+  --font-display: 'Fraunces Variable', Georgia, serif;
+}
